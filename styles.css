@@ -1,0 +1,108 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Theme color */
+:root {
+  --brand-color: #006241;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* ✅ Navigation Bar */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: var(--brand-color);
+  padding: 15px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #d4f5e9;
+  transform: scale(1.1);
+}
+
+/* ✅ Main Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* ✅ Cards Wrapper */
+.content-wrapper {
+  display: flex;
+  flex-direction:row; /*  force horizontal */
+  gap: 30px; /* Adujst this value as needed  
+  flex-wrap: wrap;
+}
+
+/* ✅ Card Design */
+.card {
+  background: cyan;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  text-align: center;
+  border: 2px solid var(--brand-color);
+
+  /* Shadow */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+  /* Smooth hover */
+  transition: 0.3s ease;
+}
+
+/* 🔥 Card Hover Effect */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ✅ Image Fix (Step 3 requirement) */
+
+/* OLD (commented out) */
+/* img {
+  width: 1000px;
+} */
+
+/* NEW responsive image */
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+
+  /* optional nice border */
+  border: 3px solid #004e62;
+}
+
+
+/* ✅ Text Styling */
+h2 {
+  color: var(--brand-color);
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 6px 0;
+  color: #333;
+  font-size: 14px;
+}
